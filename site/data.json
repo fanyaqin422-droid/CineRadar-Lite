@@ -8344,10 +8344,130 @@
       "translationStatus": "待翻译",
       "originalTitle": "WWE Star Bronson Reed Dies at 38",
       "summary": "WWE star Bronson Reed died Friday at the age of 38, the WWE confirmed in a statement. The Australian-born wrestler, whos"
+    },
+    {
+      "title": "2026贺岁档拉开大幕 “跟着电影游中国”海外放映启航",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739381.shtml",
+      "published": "Sat, 28 Nov 2026 20:26:26 +0800",
+      "kind": "电影",
+      "source": "中新网 · 文娱",
+      "region": "华语",
+      "language": "zh",
+      "translationStatus": "中文原文",
+      "originalTitle": "2026贺岁档拉开大幕 “跟着电影游中国”海外放映启航",
+      "summary": "\n　　从27日开始，2026年贺岁档(11月27日至12月31日)正式开启。截至目前，已有超五十部中外影片宣布定档。"
+    },
+    {
+      "title": "Danny Trejo Claims He “Tried” To Get Out Of Daily Wire’s Pro-ICE Movie: “They’d Sue The Hell Out Of Me”",
+      "url": "https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/",
+      "published": "Sat, 28 Nov 2026 23:41:16 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Danny Trejo Claims He “Tried” To Get Out Of Daily Wire’s Pro-ICE Movie: “They’d Sue The Hell Out Of Me”",
+      "summary": "With Pawn Shop officially in the can, Danny Trejo has shed some light on his involvement in the controversial film. The "
+    },
+    {
+      "title": "David Fincher Reveals ‘The Further Mis-Adventures of Cliff Booth’ Could Be His “Last Movie”",
+      "url": "https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/",
+      "published": "Sat, 28 Nov 2026 23:18:29 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "David Fincher Reveals ‘The Further Mis-Adventures of Cliff Booth’ Could Be His “Last Movie”",
+      "summary": "As Quentin Tarantino continues putting off directing his final movie, his collaborator David Fincher might have already "
+    },
+    {
+      "title": "Romeo Beckham Compares Film Debut In Gay Tennis Romance To ‘Call Me by Your Name’: “The Classic”",
+      "url": "https://deadline.com/2026/11/romeo-beckham-compares-film-debut-call-me-by-your-name-1237234744/",
+      "published": "Sat, 28 Nov 2026 21:53:31 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Romeo Beckham Compares Film Debut In Gay Tennis Romance To ‘Call Me by Your Name’: “The Classic”",
+      "summary": "As Romeo Beckham Makes his acting debut in Forty Love, he likens the gay tennis romance to a modern classic. The multi-h"
+    },
+    {
+      "title": "The Weekend Read: Is Netflix The New Cable? Do You Trust Joe Rogan? A Metaphorical Marriage ‘Bunker’, Remembering British Legend Jeremy Conway & Inside The Making Of ‘Hoppers’",
+      "url": "https://deadline.com/lists/the-weekend-read-netflix-as-cable-joe-rogan-bunker-tribute/",
+      "published": "Sat, 28 Nov 2026 15:30:00 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "The Weekend Read: Is Netflix The New Cable? Do You Trust Joe Rogan? A Metaphorical Marriage ‘Bunker’, Remembering British Legend Jeremy Conway & Inside The Making Of ‘Hoppers’",
+      "summary": "It’s time for The Weekend Read — Deadline’s curated collection of the long-form stories you might have missed this week."
+    },
+    {
+      "title": "Strong Earthquake Rattles Los Angeles Area",
+      "url": "https://variety.com/2026/tv/news/earthquake-rattles-los-angeles-area-1236960033/",
+      "published": "Sat, 28 Nov 2026 17:55:43 +0000",
+      "kind": "剧集",
+      "source": "Variety · TV",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Strong Earthquake Rattles Los Angeles Area",
+      "summary": "Two strong earthquakes woke up Los Angeles-area residents on a sleepy holiday weekend Saturday when many families were l"
     }
   ],
-  "lastSuccess": "2026-11-28T11:07:00+00:00",
+  "lastSuccess": "2026-11-29T01:36:02+00:00",
   "runs": [
+    {
+      "name": "中新网 · 文娱",
+      "status": "成功",
+      "detail": "读取 3 条，新增 1 条",
+      "time": "2026-11-29T01:36:02+00:00"
+    },
+    {
+      "name": "新浪 · 电影 RSS",
+      "status": "失败",
+      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
+      "time": "2026-11-29T01:36:02+00:00"
+    },
+    {
+      "name": "中新网 · 财经影视线索",
+      "status": "成功",
+      "detail": "读取 0 条，新增 0 条",
+      "time": "2026-11-29T01:36:02+00:00"
+    },
+    {
+      "name": "Deadline · Film",
+      "status": "成功",
+      "detail": "读取 12 条，新增 4 条",
+      "time": "2026-11-29T01:36:02+00:00"
+    },
+    {
+      "name": "Variety · TV",
+      "status": "成功",
+      "detail": "读取 10 条，新增 1 条",
+      "time": "2026-11-29T01:36:02+00:00"
+    },
+    {
+      "name": "国家电影局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-11-29T01:36:02+00:00"
+    },
+    {
+      "name": "广电总局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-11-29T01:36:02+00:00"
+    },
+    {
+      "name": "1905电影网／中国电影报道",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-11-29T01:36:02+00:00"
+    },
     {
       "name": "中新网 · 文娱",
       "status": "成功",
@@ -8899,54 +9019,6 @@
       "status": "成功",
       "detail": "读取 12 条，新增 8 条",
       "time": "2026-11-23T01:37:23+00:00"
-    },
-    {
-      "name": "Variety · TV",
-      "status": "成功",
-      "detail": "读取 10 条，新增 5 条",
-      "time": "2026-11-23T01:37:23+00:00"
-    },
-    {
-      "name": "国家电影局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-11-23T01:37:23+00:00"
-    },
-    {
-      "name": "广电总局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-11-23T01:37:23+00:00"
-    },
-    {
-      "name": "1905电影网／中国电影报道",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-11-23T01:37:23+00:00"
-    },
-    {
-      "name": "中新网 · 文娱",
-      "status": "成功",
-      "detail": "读取 3 条，新增 2 条",
-      "time": "2026-11-22T11:01:37+00:00"
-    },
-    {
-      "name": "新浪 · 电影 RSS",
-      "status": "失败",
-      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
-      "time": "2026-11-22T11:01:37+00:00"
-    },
-    {
-      "name": "中新网 · 财经影视线索",
-      "status": "成功",
-      "detail": "读取 0 条，新增 0 条",
-      "time": "2026-11-22T11:01:37+00:00"
-    },
-    {
-      "name": "Deadline · Film",
-      "status": "成功",
-      "detail": "读取 12 条，新增 1 条",
-      "time": "2026-11-22T11:01:37+00:00"
     }
   ]
 }
