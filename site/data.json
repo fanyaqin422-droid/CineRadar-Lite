@@ -10660,10 +10660,106 @@
       "translationStatus": "待翻译",
       "originalTitle": "Rosalyn Durant’s New ESPN Role Aims to Weave Sports Throughout Disney",
       "summary": "Rosalyn Durant’s new role at ESPN will have her playing a new game. The executive was named head of sports integration, "
+    },
+    {
+      "title": "马瑞泽凭《向北》获年度推荐微短剧男演员：真人演员胜在“活人感”",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743376.shtml",
+      "published": "Sat, 5 Dec 2026 18:03:22 +0800",
+      "kind": "剧集",
+      "source": "中新网 · 文娱",
+      "region": "华语",
+      "language": "zh",
+      "translationStatus": "中文原文",
+      "originalTitle": "马瑞泽凭《向北》获年度推荐微短剧男演员：真人演员胜在“活人感”",
+      "summary": "\n　　中新网长沙12月5日电 (记者 邓霞)12月4日晚，以“马栏苔花开 短剧群芳来”为主题的2026视听中国·马栏山微短剧之夜在长沙举行。凭借微短剧《向北》中“秦川”一角，演员马瑞泽获评年度推荐微短剧男演员。《向北》也获评融合赋能微短剧年"
+    },
+    {
+      "title": "近70部影片定档 2026年电影贺岁档票房已超3亿元",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743272.shtml",
+      "published": "Sat, 5 Dec 2026 13:27:35 +0800",
+      "kind": "电影",
+      "source": "中新网 · 文娱",
+      "region": "华语",
+      "language": "zh",
+      "translationStatus": "中文原文",
+      "originalTitle": "近70部影片定档 2026年电影贺岁档票房已超3亿元",
+      "summary": "\n截至目前"
+    },
+    {
+      "title": "古装断案笑语健康 微短剧《健康开心府》传播成效研讨会在京举行",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743234.shtml",
+      "published": "Sat, 5 Dec 2026 12:35:42 +0800",
+      "kind": "剧集",
+      "source": "中新网 · 文娱",
+      "region": "华语",
+      "language": "zh",
+      "translationStatus": "中文原文",
+      "originalTitle": "古装断案笑语健康 微短剧《健康开心府》传播成效研讨会在京举行",
+      "summary": "\n　　中新网北京12月5日电  一声惊堂木响，百姓带着各自的健康困惑走进公堂，一场场别开生面的“审理”就此展开……以古装包公断案形式演绎、由广西一线医务人员出演的健康科普微短剧《健康开心府》，已在多个网络平台上线。"
+    },
+    {
+      "title": "IDA Documentary Awards: ‘Concrete Land’ Takes Top Award; ‘A Fox Under A Pink Moon,’ ‘American Doctor,’ ‘Rehearsals For A Revolution’ Claim Prizes",
+      "url": "https://deadline.com/2026/12/2026-ida-documentary-awards-winners-list-1237241392/",
+      "published": "Sat, 05 Dec 2026 05:46:00 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "IDA Documentary Awards: ‘Concrete Land’ Takes Top Award; ‘A Fox Under A Pink Moon,’ ‘American Doctor,’ ‘Rehearsals For A Revolution’ Claim Prizes",
+      "summary": "Concrete Land was a surprise winner of the top prize at the IDA Documentary Awards Friday night, winning Best Documentar"
     }
   ],
-  "lastSuccess": "2026-12-05T01:49:23+00:00",
+  "lastSuccess": "2026-12-05T11:12:47+00:00",
   "runs": [
+    {
+      "name": "中新网 · 文娱",
+      "status": "成功",
+      "detail": "读取 6 条，新增 3 条",
+      "time": "2026-12-05T11:12:47+00:00"
+    },
+    {
+      "name": "新浪 · 电影 RSS",
+      "status": "失败",
+      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
+      "time": "2026-12-05T11:12:47+00:00"
+    },
+    {
+      "name": "中新网 · 财经影视线索",
+      "status": "成功",
+      "detail": "读取 0 条，新增 0 条",
+      "time": "2026-12-05T11:12:47+00:00"
+    },
+    {
+      "name": "Deadline · Film",
+      "status": "成功",
+      "detail": "读取 12 条，新增 1 条",
+      "time": "2026-12-05T11:12:47+00:00"
+    },
+    {
+      "name": "Variety · TV",
+      "status": "成功",
+      "detail": "读取 10 条，新增 0 条",
+      "time": "2026-12-05T11:12:47+00:00"
+    },
+    {
+      "name": "国家电影局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-05T11:12:47+00:00"
+    },
+    {
+      "name": "广电总局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-05T11:12:47+00:00"
+    },
+    {
+      "name": "1905电影网／中国电影报道",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-05T11:12:47+00:00"
+    },
     {
       "name": "中新网 · 文娱",
       "status": "成功",
@@ -11215,54 +11311,6 @@
       "status": "成功",
       "detail": "读取 12 条，新增 0 条",
       "time": "2026-11-29T11:08:19+00:00"
-    },
-    {
-      "name": "Variety · TV",
-      "status": "成功",
-      "detail": "读取 10 条，新增 1 条",
-      "time": "2026-11-29T11:08:19+00:00"
-    },
-    {
-      "name": "国家电影局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-11-29T11:08:19+00:00"
-    },
-    {
-      "name": "广电总局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-11-29T11:08:19+00:00"
-    },
-    {
-      "name": "1905电影网／中国电影报道",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-11-29T11:08:19+00:00"
-    },
-    {
-      "name": "中新网 · 文娱",
-      "status": "成功",
-      "detail": "读取 3 条，新增 1 条",
-      "time": "2026-11-29T01:36:02+00:00"
-    },
-    {
-      "name": "新浪 · 电影 RSS",
-      "status": "失败",
-      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
-      "time": "2026-11-29T01:36:02+00:00"
-    },
-    {
-      "name": "中新网 · 财经影视线索",
-      "status": "成功",
-      "detail": "读取 0 条，新增 0 条",
-      "time": "2026-11-29T01:36:02+00:00"
-    },
-    {
-      "name": "Deadline · Film",
-      "status": "成功",
-      "detail": "读取 12 条，新增 4 条",
-      "time": "2026-11-29T01:36:02+00:00"
     }
   ]
 }
