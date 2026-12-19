@@ -15196,10 +15196,130 @@
       "translationStatus": "待翻译",
       "originalTitle": "‘High Potential,’ ‘Dancing With the Stars,’ ‘Marshals’ Lead Broadcast TV 2026 Rankers (EXCLUSIVE)",
       "summary": "As 2026 draws to a close, broadcast series including ABC’s “High Potential” and “Dancing With the Stars” and CBS’ “Marsh"
+    },
+    {
+      "title": "第七届庐山国际爱情电影周开幕 近50部中外影片集中展映",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml",
+      "published": "Sat, 19 Dec 2026 22:26:44 +0800",
+      "kind": "电影",
+      "source": "中新网 · 文娱",
+      "region": "华语",
+      "language": "zh",
+      "translationStatus": "中文原文",
+      "originalTitle": "第七届庐山国际爱情电影周开幕 近50部中外影片集中展映",
+      "summary": "\n　　中新社江西庐山12月19日电 (记者 李韵涵)第七届庐山国际爱情电影周19日晚在江西庐山开幕。即日起至25日，近50部中外影片将在此集中展映。"
+    },
+    {
+      "title": "从取景地到第一出品方：四川电影如何撬动“主控支点”",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751750.shtml",
+      "published": "Sat, 19 Dec 2026 20:24:51 +0800",
+      "kind": "电影",
+      "source": "中新网 · 文娱",
+      "region": "华语",
+      "language": "zh",
+      "translationStatus": "中文原文",
+      "originalTitle": "从取景地到第一出品方：四川电影如何撬动“主控支点”",
+      "summary": "\n　　中新网成都12月19日电 (单鹏)近日在成都推介新作《明天，会更好》时，导演陈可辛说，四川是这部影片的“第六位演员”。抚琴菜市、西村大院的市井烟火，峨眉山的山水风光，都被尽数收进镜头。"
+    },
+    {
+      "title": "喜剧院线电影《功夫烧烤》在深圳沙井金蚝节上启动",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751752.shtml",
+      "published": "Sat, 19 Dec 2026 20:24:25 +0800",
+      "kind": "电影",
+      "source": "中新网 · 文娱",
+      "region": "华语",
+      "language": "zh",
+      "translationStatus": "中文原文",
+      "originalTitle": "喜剧院线电影《功夫烧烤》在深圳沙井金蚝节上启动",
+      "summary": "\n　　中新网深圳12月19日电 (记者 索有为)喜剧院线电影《功夫烧烤》启动仪式19日在深圳市宝安区沙井金蚝节上启动。影片不靠奇观取胜，而是把镜头对准普通人，讲述他们在生活的重压之下如何守住善良、诚实劳动。"
+    },
+    {
+      "title": "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86",
+      "url": "https://deadline.com/2026/12/channing-wilroy-dead-1237254944/",
+      "published": "Sat, 19 Dec 2026 15:03:34 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86",
+      "summary": "Channing Wilroy, the Baltimore native who fell in with another son of the so-called Charm City, John Waters, became a pa"
+    },
+    {
+      "title": "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
+      "url": "https://deadline.com/2026/12/king-charles-meeting-spice-girls-netflix-doc-1237254280/",
+      "published": "Sat, 19 Dec 2026 10:00:00 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
+      "summary": "King Charles III will recall the time he spiced up his life and met the Spice Girls in a new Netflix feature doc. Presen"
+    },
+    {
+      "title": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
+      "url": "https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/",
+      "published": "Sat, 19 Dec 2026 09:52:09 +0000",
+      "kind": "剧集",
+      "source": "Variety · TV",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
+      "summary": "Season 4 of “Jujutsu Kaisen” got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse’s “"
     }
   ],
-  "lastSuccess": "2026-12-19T05:25:14+00:00",
+  "lastSuccess": "2026-12-19T15:29:31+00:00",
   "runs": [
+    {
+      "name": "中新网 · 文娱",
+      "status": "成功",
+      "detail": "读取 5 条，新增 3 条",
+      "time": "2026-12-19T15:29:31+00:00"
+    },
+    {
+      "name": "新浪 · 电影 RSS",
+      "status": "失败",
+      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
+      "time": "2026-12-19T15:29:31+00:00"
+    },
+    {
+      "name": "中新网 · 财经影视线索",
+      "status": "成功",
+      "detail": "读取 0 条，新增 0 条",
+      "time": "2026-12-19T15:29:31+00:00"
+    },
+    {
+      "name": "Deadline · Film",
+      "status": "成功",
+      "detail": "读取 12 条，新增 2 条",
+      "time": "2026-12-19T15:29:31+00:00"
+    },
+    {
+      "name": "Variety · TV",
+      "status": "成功",
+      "detail": "读取 10 条，新增 1 条",
+      "time": "2026-12-19T15:29:31+00:00"
+    },
+    {
+      "name": "国家电影局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-19T15:29:31+00:00"
+    },
+    {
+      "name": "广电总局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-19T15:29:31+00:00"
+    },
+    {
+      "name": "1905电影网／中国电影报道",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-19T15:29:31+00:00"
+    },
     {
       "name": "中新网 · 文娱",
       "status": "成功",
@@ -15751,54 +15871,6 @@
       "status": "成功",
       "detail": "读取 12 条，新增 12 条",
       "time": "2026-12-10T14:34:12+00:00"
-    },
-    {
-      "name": "Variety · TV",
-      "status": "成功",
-      "detail": "读取 10 条，新增 10 条",
-      "time": "2026-12-10T14:34:12+00:00"
-    },
-    {
-      "name": "国家电影局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-10T14:34:12+00:00"
-    },
-    {
-      "name": "广电总局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-10T14:34:12+00:00"
-    },
-    {
-      "name": "1905电影网／中国电影报道",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-10T14:34:12+00:00"
-    },
-    {
-      "name": "中新网 · 文娱",
-      "status": "成功",
-      "detail": "读取 4 条，新增 4 条",
-      "time": "2026-12-09T11:38:41+00:00"
-    },
-    {
-      "name": "新浪 · 电影 RSS",
-      "status": "失败",
-      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
-      "time": "2026-12-09T11:38:41+00:00"
-    },
-    {
-      "name": "中新网 · 财经影视线索",
-      "status": "成功",
-      "detail": "读取 0 条，新增 0 条",
-      "time": "2026-12-09T11:38:41+00:00"
-    },
-    {
-      "name": "Deadline · Film",
-      "status": "成功",
-      "detail": "读取 12 条，新增 12 条",
-      "time": "2026-12-09T11:38:41+00:00"
     }
   ]
 }
