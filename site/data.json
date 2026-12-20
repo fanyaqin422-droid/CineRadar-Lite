@@ -15375,7 +15375,7 @@
       "language": "en",
       "translationStatus": "待翻译",
       "originalTitle": "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
-      "summary": "Timothée Chalamet opened the last “SNL” of 2026 by reliving his greatest hits of the year amid cameos from Michael B. Jo"
+      "summary": "Timothée Chalamet opened the last “Saturday Night Live” of 2026 by reliving his highs and lows of the year amid cameos f"
     },
     {
       "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
@@ -15424,10 +15424,106 @@
       "translationStatus": "待翻译",
       "originalTitle": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
       "summary": "From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberl"
+    },
+    {
+      "title": "意大利电影人马可·穆勒：“年轻人镜头下有中国新景”",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751990.shtml",
+      "published": "Sun, 20 Dec 2026 16:17:30 +0800",
+      "kind": "电影",
+      "source": "中新网 · 文娱",
+      "region": "华语",
+      "language": "zh",
+      "translationStatus": "中文原文",
+      "originalTitle": "意大利电影人马可·穆勒：“年轻人镜头下有中国新景”",
+      "summary": "\n　　中新社江西庐山12月20日电 (记者 李韵涵)“年轻导演可以把许多新鲜的、富有中国特色的故事讲给海外观众听。”意大利电影制片人马可·穆勒在参加第七届庐山国际爱情电影周期间接受中新社记者采访时表示，年轻人镜头下有中国新景。"
+    },
+    {
+      "title": "Inside Robert Eggers’ ‘Werwulf’: MACK & Focus Features To Release Companion Book",
+      "url": "https://deadline.com/gallery/robert-eggers-werwulf-mack-book-screenplay/",
+      "published": "Sun, 20 Dec 2026 15:00:19 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Inside Robert Eggers’ ‘Werwulf’: MACK & Focus Features To Release Companion Book",
+      "summary": "Focus Features and art book publisher MACK are set to release a visual companion to Robert Eggers’ highly anticipated me"
+    },
+    {
+      "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+      "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
+      "published": "Sun, 20 Dec 2026 06:07:43 +0000",
+      "kind": "AI影视",
+      "source": "Variety · TV",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+      "summary": "Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intel"
+    },
+    {
+      "title": "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
+      "url": "https://variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451/",
+      "published": "Sun, 20 Dec 2026 05:43:44 +0000",
+      "kind": "剧集",
+      "source": "Variety · TV",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
+      "summary": "Timothée Chalamet revived fan-favorite “Saturday Night Live” character, brainless rapper $mokeCheddaThaAssGetta, alongsi"
     }
   ],
-  "lastSuccess": "2026-12-20T05:15:34+00:00",
+  "lastSuccess": "2026-12-20T15:42:45+00:00",
   "runs": [
+    {
+      "name": "中新网 · 文娱",
+      "status": "成功",
+      "detail": "读取 5 条，新增 1 条",
+      "time": "2026-12-20T15:42:45+00:00"
+    },
+    {
+      "name": "新浪 · 电影 RSS",
+      "status": "失败",
+      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
+      "time": "2026-12-20T15:42:45+00:00"
+    },
+    {
+      "name": "中新网 · 财经影视线索",
+      "status": "成功",
+      "detail": "读取 0 条，新增 0 条",
+      "time": "2026-12-20T15:42:45+00:00"
+    },
+    {
+      "name": "Deadline · Film",
+      "status": "成功",
+      "detail": "读取 12 条，新增 1 条",
+      "time": "2026-12-20T15:42:45+00:00"
+    },
+    {
+      "name": "Variety · TV",
+      "status": "成功",
+      "detail": "读取 10 条，新增 2 条",
+      "time": "2026-12-20T15:42:45+00:00"
+    },
+    {
+      "name": "国家电影局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-20T15:42:45+00:00"
+    },
+    {
+      "name": "广电总局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-20T15:42:45+00:00"
+    },
+    {
+      "name": "1905电影网／中国电影报道",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-20T15:42:45+00:00"
+    },
     {
       "name": "中新网 · 文娱",
       "status": "成功",
@@ -15979,54 +16075,6 @@
       "status": "成功",
       "detail": "读取 12 条，新增 12 条",
       "time": "2026-12-12T14:54:19+00:00"
-    },
-    {
-      "name": "Variety · TV",
-      "status": "成功",
-      "detail": "读取 10 条，新增 10 条",
-      "time": "2026-12-12T14:54:19+00:00"
-    },
-    {
-      "name": "国家电影局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-12T14:54:19+00:00"
-    },
-    {
-      "name": "广电总局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-12T14:54:19+00:00"
-    },
-    {
-      "name": "1905电影网／中国电影报道",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-12T14:54:19+00:00"
-    },
-    {
-      "name": "中新网 · 文娱",
-      "status": "成功",
-      "detail": "读取 2 条，新增 2 条",
-      "time": "2026-12-11T15:20:31+00:00"
-    },
-    {
-      "name": "新浪 · 电影 RSS",
-      "status": "失败",
-      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
-      "time": "2026-12-11T15:20:31+00:00"
-    },
-    {
-      "name": "中新网 · 财经影视线索",
-      "status": "成功",
-      "detail": "读取 0 条，新增 0 条",
-      "time": "2026-12-11T15:20:31+00:00"
-    },
-    {
-      "name": "Deadline · Film",
-      "status": "成功",
-      "detail": "读取 12 条，新增 12 条",
-      "time": "2026-12-11T15:20:31+00:00"
     }
   ]
 }
