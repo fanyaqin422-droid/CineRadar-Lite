@@ -16972,10 +16972,106 @@
       "translationStatus": "待翻译",
       "originalTitle": "Spain Will Not Participate in Eurovision Song Contest 2027",
       "summary": "Spanish national broadcaster RTVE has confirmed it will not participate in next year’s Eurovision Song Contest. The 2027"
+    },
+    {
+      "title": "James Graham Explains How His Intimate Stage Play ‘Ink’ Became A “Punky And Loud” Danny Boyle Movie",
+      "url": "https://deadline.com/2026/12/ink-writer-james-graham-interview-1237235054/",
+      "published": "Thu, 24 Dec 2026 14:45:00 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "James Graham Explains How His Intimate Stage Play ‘Ink’ Became A “Punky And Loud” Danny Boyle Movie",
+      "summary": "Playwright James Graham, screenwriter of Danny Boyle’s film Ink, describes it as “a sort of origin story” for how the U."
+    },
+    {
+      "title": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal",
+      "url": "https://variety.com/2026/tv/news/charter-sues-la-lakers-sportsnet-tv-deal-1236984269/",
+      "published": "Thu, 24 Dec 2026 16:19:54 +0000",
+      "kind": "剧集",
+      "source": "Variety · TV",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal",
+      "summary": "The fight between cable giant Charter Communications and the Los Angeles Lakers just got litigious. Charter sued the NBA"
+    },
+    {
+      "title": "‘Mog’s Bad Thing’ Director Robin Shaw on Swerving CGI for Channel 4 Animated Adaptation: It’s All Hand-Painted and Hand-Drawn’",
+      "url": "https://variety.com/2026/tv/global/mogs-bad-thing-robin-shaw-hand-drawn-painted-1236982753/",
+      "published": "Thu, 24 Dec 2026 16:15:00 +0000",
+      "kind": "剧集",
+      "source": "Variety · TV",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "‘Mog’s Bad Thing’ Director Robin Shaw on Swerving CGI for Channel 4 Animated Adaptation: It’s All Hand-Painted and Hand-Drawn’",
+      "summary": "While “Harry Potter” may be getting the lion’s share of attention on Christmas Day, there is another adaptation of a bel"
+    },
+    {
+      "title": "Russell Brand’s Production Company Threatened With Closure",
+      "url": "https://variety.com/2026/tv/global/russell-brand-production-company-closure-1236984214/",
+      "published": "Thu, 24 Dec 2026 13:04:10 +0000",
+      "kind": "剧集",
+      "source": "Variety · TV",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Russell Brand’s Production Company Threatened With Closure",
+      "summary": "Russell Brand’s production company has been threatened with closure after he failed to file mandatory paperwork with Com"
     }
   ],
-  "lastSuccess": "2026-12-24T06:19:24+00:00",
+  "lastSuccess": "2026-12-24T17:19:42+00:00",
   "runs": [
+    {
+      "name": "中新网 · 文娱",
+      "status": "成功",
+      "detail": "读取 1 条，新增 0 条",
+      "time": "2026-12-24T17:19:42+00:00"
+    },
+    {
+      "name": "新浪 · 电影 RSS",
+      "status": "失败",
+      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
+      "time": "2026-12-24T17:19:42+00:00"
+    },
+    {
+      "name": "中新网 · 财经影视线索",
+      "status": "成功",
+      "detail": "读取 0 条，新增 0 条",
+      "time": "2026-12-24T17:19:42+00:00"
+    },
+    {
+      "name": "Deadline · Film",
+      "status": "成功",
+      "detail": "读取 12 条，新增 1 条",
+      "time": "2026-12-24T17:19:42+00:00"
+    },
+    {
+      "name": "Variety · TV",
+      "status": "成功",
+      "detail": "读取 10 条，新增 3 条",
+      "time": "2026-12-24T17:19:42+00:00"
+    },
+    {
+      "name": "国家电影局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-24T17:19:42+00:00"
+    },
+    {
+      "name": "广电总局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-24T17:19:42+00:00"
+    },
+    {
+      "name": "1905电影网／中国电影报道",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-24T17:19:42+00:00"
+    },
     {
       "name": "中新网 · 文娱",
       "status": "成功",
@@ -17527,54 +17623,6 @@
       "status": "成功",
       "detail": "读取 12 条，新增 10 条",
       "time": "2026-12-18T16:21:21+00:00"
-    },
-    {
-      "name": "Variety · TV",
-      "status": "成功",
-      "detail": "读取 10 条，新增 6 条",
-      "time": "2026-12-18T16:21:21+00:00"
-    },
-    {
-      "name": "国家电影局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-18T16:21:21+00:00"
-    },
-    {
-      "name": "广电总局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-18T16:21:21+00:00"
-    },
-    {
-      "name": "1905电影网／中国电影报道",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-18T16:21:21+00:00"
-    },
-    {
-      "name": "中新网 · 文娱",
-      "status": "成功",
-      "detail": "读取 1 条，新增 0 条",
-      "time": "2026-12-18T05:34:02+00:00"
-    },
-    {
-      "name": "新浪 · 电影 RSS",
-      "status": "失败",
-      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
-      "time": "2026-12-18T05:34:02+00:00"
-    },
-    {
-      "name": "中新网 · 财经影视线索",
-      "status": "成功",
-      "detail": "读取 1 条，新增 1 条",
-      "time": "2026-12-18T05:34:02+00:00"
-    },
-    {
-      "name": "Deadline · Film",
-      "status": "成功",
-      "detail": "读取 12 条，新增 12 条",
-      "time": "2026-12-18T05:34:02+00:00"
     }
   ]
 }
