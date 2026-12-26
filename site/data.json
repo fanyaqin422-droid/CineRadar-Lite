@@ -17380,10 +17380,94 @@
       "translationStatus": "待翻译",
       "originalTitle": "‘Harry Potter’ TV Show Cast Guide: Who’s Who in Hogwarts?",
       "summary": "It’s finally time to return to Hogwarts with HBO’s highly anticipated TV remake of “Harry Potter.” Releasing on Christma"
+    },
+    {
+      "title": "The Weekend Read: Clint Eastwood Appreciation, Javier Bardem’s Bond Villain Idea, Gemma Chan On ‘Josephine’, Brad Bird Talks ‘Ray Gunn’ Utopia & ‘The Gilded Age’ Finale Breakdown",
+      "url": "https://deadline.com/lists/clint-eastwood-javier-bardem-gemma-chan-interview/",
+      "published": "Sat, 26 Dec 2026 15:30:00 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "The Weekend Read: Clint Eastwood Appreciation, Javier Bardem’s Bond Villain Idea, Gemma Chan On ‘Josephine’, Brad Bird Talks ‘Ray Gunn’ Utopia & ‘The Gilded Age’ Finale Breakdown",
+      "summary": "Happy holidays and welcome to The Weekend Read, Deadline’s curated collection of the long-ream stories you might have mi"
+    },
+    {
+      "title": "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
+      "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/",
+      "published": "Sat, 26 Dec 2026 14:00:00 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
+      "summary": "Seismic shocks continued hitting the international film and TV biz in 2026. In an industry that feels as globalized as i"
+    },
+    {
+      "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+      "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+      "published": "Sat, 26 Dec 2026 06:50:22 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+      "summary": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching In"
     }
   ],
-  "lastSuccess": "2026-12-26T06:09:07+00:00",
+  "lastSuccess": "2026-12-26T16:29:04+00:00",
   "runs": [
+    {
+      "name": "中新网 · 文娱",
+      "status": "成功",
+      "detail": "读取 2 条，新增 0 条",
+      "time": "2026-12-26T16:29:04+00:00"
+    },
+    {
+      "name": "新浪 · 电影 RSS",
+      "status": "失败",
+      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
+      "time": "2026-12-26T16:29:04+00:00"
+    },
+    {
+      "name": "中新网 · 财经影视线索",
+      "status": "成功",
+      "detail": "读取 0 条，新增 0 条",
+      "time": "2026-12-26T16:29:04+00:00"
+    },
+    {
+      "name": "Deadline · Film",
+      "status": "成功",
+      "detail": "读取 12 条，新增 3 条",
+      "time": "2026-12-26T16:29:04+00:00"
+    },
+    {
+      "name": "Variety · TV",
+      "status": "成功",
+      "detail": "读取 10 条，新增 0 条",
+      "time": "2026-12-26T16:29:04+00:00"
+    },
+    {
+      "name": "国家电影局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-26T16:29:04+00:00"
+    },
+    {
+      "name": "广电总局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-26T16:29:04+00:00"
+    },
+    {
+      "name": "1905电影网／中国电影报道",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2026-12-26T16:29:04+00:00"
+    },
     {
       "name": "中新网 · 文娱",
       "status": "成功",
@@ -17935,54 +18019,6 @@
       "status": "成功",
       "detail": "读取 12 条，新增 1 条",
       "time": "2026-12-20T15:42:45+00:00"
-    },
-    {
-      "name": "Variety · TV",
-      "status": "成功",
-      "detail": "读取 10 条，新增 2 条",
-      "time": "2026-12-20T15:42:45+00:00"
-    },
-    {
-      "name": "国家电影局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-20T15:42:45+00:00"
-    },
-    {
-      "name": "广电总局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-20T15:42:45+00:00"
-    },
-    {
-      "name": "1905电影网／中国电影报道",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-20T15:42:45+00:00"
-    },
-    {
-      "name": "中新网 · 文娱",
-      "status": "成功",
-      "detail": "读取 6 条，新增 1 条",
-      "time": "2026-12-20T05:15:34+00:00"
-    },
-    {
-      "name": "新浪 · 电影 RSS",
-      "status": "失败",
-      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
-      "time": "2026-12-20T05:15:34+00:00"
-    },
-    {
-      "name": "中新网 · 财经影视线索",
-      "status": "成功",
-      "detail": "读取 0 条，新增 0 条",
-      "time": "2026-12-20T05:15:34+00:00"
-    },
-    {
-      "name": "Deadline · Film",
-      "status": "成功",
-      "detail": "读取 12 条，新增 7 条",
-      "time": "2026-12-20T05:15:34+00:00"
     }
   ]
 }
