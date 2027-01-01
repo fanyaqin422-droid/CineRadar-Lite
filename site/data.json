@@ -11370,15 +11370,15 @@
       "summary": "The One Chicago family is paying tribute to Marlyne Barrett, who died on Saturday following a brief illness. She was 48."
     },
     {
-      "title": "Dwayne Johnson Premieres ‘Jumanji: Open World’ in Hollywood, Sombr Performs in Philadelphia and More Celeb Red Carpet Photos: December 2026",
+      "title": "Hilary Duff, Ryan Seacrest, Anderson Cooper, Andy Cohen and More Celebrate New Year’s Eve: Celeb Red Carpet Photos (December 2026)",
       "url": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
-      "published": "Mon, 21 Dec 2026 15:00:10 +0000",
+      "published": "Fri, 01 Jan 2027 17:20:10 +0000",
       "kind": "剧集",
       "source": "Variety · TV",
       "region": "海外",
       "language": "en",
       "translationStatus": "待翻译",
-      "originalTitle": "Dwayne Johnson Premieres ‘Jumanji: Open World’ in Hollywood, Sombr Performs in Philadelphia and More Celeb Red Carpet Photos: December 2026",
+      "originalTitle": "Hilary Duff, Ryan Seacrest, Anderson Cooper, Andy Cohen and More Celebrate New Year’s Eve: Celeb Red Carpet Photos (December 2026)",
       "summary": "December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to t"
     },
     {
@@ -18700,10 +18700,82 @@
       "translationStatus": "待翻译",
       "originalTitle": "Media Stocks 2026 Winners & Losers: Netflix and Skydance Stumble, Disney Climbs, Lionsgate and Starz Soar, and More",
       "summary": "This year was a mixed bag for Hollywood stocks, as the streaming revolution continued in full swing, AI prompted new fea"
+    },
+    {
+      "title": "场次稳定票价持续回落 《2026中国电影市场数据洞察》发布",
+      "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758524.shtml",
+      "published": "Fri, 1 Jan 2027 16:34:58 +0800",
+      "kind": "电影",
+      "source": "中新网 · 文娱",
+      "region": "华语",
+      "language": "zh",
+      "translationStatus": "中文原文",
+      "originalTitle": "场次稳定票价持续回落 《2026中国电影市场数据洞察》发布",
+      "summary": "\n　　中新网北京1月1日电 (记者 高凯)2027年1月1日，猫眼研究院发布《2026中国电影市场数据洞察》。数据显示，2026 年，中国内地全年票房累计341.10亿元，总观影人次8.69亿，场均人次为近6年最低；总场次数近三年基本保持稳"
+    },
+    {
+      "title": "‘Ink’ Stars Jack O’Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: “He’s Indefatigable”",
+      "url": "https://deadline.com/2027/01/ink-jack-oconnell-guy-pearce-danny-boyle-interview-1237253433/",
+      "published": "Fri, 01 Jan 2027 14:30:00 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "‘Ink’ Stars Jack O’Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: “He’s Indefatigable”",
+      "summary": "When Danny Boyle brought James Graham’s play Ink to the screen, he locked in two major talents as his key players: Jack "
     }
   ],
-  "lastSuccess": "2027-01-01T07:10:11+00:00",
+  "lastSuccess": "2027-01-01T18:17:55+00:00",
   "runs": [
+    {
+      "name": "中新网 · 文娱",
+      "status": "成功",
+      "detail": "读取 4 条，新增 1 条",
+      "time": "2027-01-01T18:17:55+00:00"
+    },
+    {
+      "name": "新浪 · 电影 RSS",
+      "status": "失败",
+      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
+      "time": "2027-01-01T18:17:55+00:00"
+    },
+    {
+      "name": "中新网 · 财经影视线索",
+      "status": "成功",
+      "detail": "读取 0 条，新增 0 条",
+      "time": "2027-01-01T18:17:55+00:00"
+    },
+    {
+      "name": "Deadline · Film",
+      "status": "成功",
+      "detail": "读取 12 条，新增 1 条",
+      "time": "2027-01-01T18:17:55+00:00"
+    },
+    {
+      "name": "Variety · TV",
+      "status": "成功",
+      "detail": "读取 10 条，新增 0 条",
+      "time": "2027-01-01T18:17:55+00:00"
+    },
+    {
+      "name": "国家电影局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2027-01-01T18:17:55+00:00"
+    },
+    {
+      "name": "广电总局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2027-01-01T18:17:55+00:00"
+    },
+    {
+      "name": "1905电影网／中国电影报道",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2027-01-01T18:17:55+00:00"
+    },
     {
       "name": "中新网 · 文娱",
       "status": "成功",
@@ -19255,54 +19327,6 @@
       "status": "成功",
       "detail": "读取 12 条，新增 3 条",
       "time": "2026-12-26T16:29:04+00:00"
-    },
-    {
-      "name": "Variety · TV",
-      "status": "成功",
-      "detail": "读取 10 条，新增 0 条",
-      "time": "2026-12-26T16:29:04+00:00"
-    },
-    {
-      "name": "国家电影局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-26T16:29:04+00:00"
-    },
-    {
-      "name": "广电总局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-26T16:29:04+00:00"
-    },
-    {
-      "name": "1905电影网／中国电影报道",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-26T16:29:04+00:00"
-    },
-    {
-      "name": "中新网 · 文娱",
-      "status": "成功",
-      "detail": "读取 2 条，新增 0 条",
-      "time": "2026-12-26T06:09:07+00:00"
-    },
-    {
-      "name": "新浪 · 电影 RSS",
-      "status": "失败",
-      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
-      "time": "2026-12-26T06:09:07+00:00"
-    },
-    {
-      "name": "中新网 · 财经影视线索",
-      "status": "成功",
-      "detail": "读取 0 条，新增 0 条",
-      "time": "2026-12-26T06:09:07+00:00"
-    },
-    {
-      "name": "Deadline · Film",
-      "status": "成功",
-      "detail": "读取 12 条，新增 3 条",
-      "time": "2026-12-26T06:09:07+00:00"
     }
   ]
 }
