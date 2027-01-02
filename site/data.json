@@ -18724,10 +18724,118 @@
       "translationStatus": "待翻译",
       "originalTitle": "‘Ink’ Stars Jack O’Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: “He’s Indefatigable”",
       "summary": "When Danny Boyle brought James Graham’s play Ink to the screen, he locked in two major talents as his key players: Jack "
+    },
+    {
+      "title": "‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal",
+      "url": "https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/",
+      "published": "Fri, 01 Jan 2027 22:14:18 +0000",
+      "kind": "电影",
+      "source": "Deadline · Film",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal",
+      "summary": "At least Sean Whalen is finding a little levity amid reports of very extreme weather in Southern California. The actor w"
+    },
+    {
+      "title": "Mark Rober on Hiring Jimmy Kimmel as a ‘Fart Sommelier’ in New Netflix Series ‘Schooled!’ and Keeping His Shows Authentic: ‘I’ll Never Run Out of Ideas’",
+      "url": "https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/",
+      "published": "Fri, 01 Jan 2027 19:29:00 +0000",
+      "kind": "剧集",
+      "source": "Variety · TV",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Mark Rober on Hiring Jimmy Kimmel as a ‘Fart Sommelier’ in New Netflix Series ‘Schooled!’ and Keeping His Shows Authentic: ‘I’ll Never Run Out of Ideas’",
+      "summary": "Mark Rober is one of the most famous people on the planet, at least for those under the age of 30. Dubbed the Willy Wonk"
+    },
+    {
+      "title": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
+      "url": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/",
+      "published": "Fri, 01 Jan 2027 18:53:21 +0000",
+      "kind": "剧集",
+      "source": "Variety · TV",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
+      "summary": "The 2026 Rose Bowl Game has officially been delayed due to the heavy rain that is pelting Southern California. The game "
+    },
+    {
+      "title": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
+      "url": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
+      "published": "Fri, 01 Jan 2027 18:46:00 +0000",
+      "kind": "剧集",
+      "source": "Variety · TV",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
+      "summary": "In an unusual move, the freshman Bravo show “Small Town Trouble: Texas” has mysteriously been pulled from both the strea"
+    },
+    {
+      "title": "Ryan Seacrest Rings in 2027 on ‘Dick Clark’s New Year’s Rockin’ Eve’",
+      "url": "https://variety.com/2026/music/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187/",
+      "published": "Fri, 01 Jan 2027 05:02:00 +0000",
+      "kind": "剧集",
+      "source": "Variety · TV",
+      "region": "海外",
+      "language": "en",
+      "translationStatus": "待翻译",
+      "originalTitle": "Ryan Seacrest Rings in 2027 on ‘Dick Clark’s New Year’s Rockin’ Eve’",
+      "summary": "A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s New Year’s Rock"
     }
   ],
-  "lastSuccess": "2027-01-01T18:17:55+00:00",
+  "lastSuccess": "2027-01-02T06:41:36+00:00",
   "runs": [
+    {
+      "name": "中新网 · 文娱",
+      "status": "成功",
+      "detail": "读取 3 条，新增 0 条",
+      "time": "2027-01-02T06:41:36+00:00"
+    },
+    {
+      "name": "新浪 · 电影 RSS",
+      "status": "失败",
+      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
+      "time": "2027-01-02T06:41:36+00:00"
+    },
+    {
+      "name": "中新网 · 财经影视线索",
+      "status": "成功",
+      "detail": "读取 0 条，新增 0 条",
+      "time": "2027-01-02T06:41:36+00:00"
+    },
+    {
+      "name": "Deadline · Film",
+      "status": "成功",
+      "detail": "读取 12 条，新增 1 条",
+      "time": "2027-01-02T06:41:36+00:00"
+    },
+    {
+      "name": "Variety · TV",
+      "status": "成功",
+      "detail": "读取 10 条，新增 4 条",
+      "time": "2027-01-02T06:41:36+00:00"
+    },
+    {
+      "name": "国家电影局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2027-01-02T06:41:36+00:00"
+    },
+    {
+      "name": "广电总局",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2027-01-02T06:41:36+00:00"
+    },
+    {
+      "name": "1905电影网／中国电影报道",
+      "status": "手动导入",
+      "detail": "来源未配置自动采集",
+      "time": "2027-01-02T06:41:36+00:00"
+    },
     {
       "name": "中新网 · 文娱",
       "status": "成功",
@@ -19279,54 +19387,6 @@
       "status": "成功",
       "detail": "读取 12 条，新增 2 条",
       "time": "2026-12-27T05:57:05+00:00"
-    },
-    {
-      "name": "Variety · TV",
-      "status": "成功",
-      "detail": "读取 10 条，新增 4 条",
-      "time": "2026-12-27T05:57:05+00:00"
-    },
-    {
-      "name": "国家电影局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-27T05:57:05+00:00"
-    },
-    {
-      "name": "广电总局",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-27T05:57:05+00:00"
-    },
-    {
-      "name": "1905电影网／中国电影报道",
-      "status": "手动导入",
-      "detail": "来源未配置自动采集",
-      "time": "2026-12-27T05:57:05+00:00"
-    },
-    {
-      "name": "中新网 · 文娱",
-      "status": "成功",
-      "detail": "读取 2 条，新增 0 条",
-      "time": "2026-12-26T16:29:04+00:00"
-    },
-    {
-      "name": "新浪 · 电影 RSS",
-      "status": "失败",
-      "detail": "未解析到包含 HTTPS 链接的 RSS 条目",
-      "time": "2026-12-26T16:29:04+00:00"
-    },
-    {
-      "name": "中新网 · 财经影视线索",
-      "status": "成功",
-      "detail": "读取 0 条，新增 0 条",
-      "time": "2026-12-26T16:29:04+00:00"
-    },
-    {
-      "name": "Deadline · Film",
-      "status": "成功",
-      "detail": "读取 12 条，新增 3 条",
-      "time": "2026-12-26T16:29:04+00:00"
     }
   ]
 }
